@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebDynpro xmlns="http://www.sap.com/wd/webdynpro">
+  <View name="MainView">
+    <Title>Employee Details</Title>
+    <FormContainer id="mainForm">
+      
+        <FormElement>
+          <Label text="FirstName" />
+          <Field>
+            <InputField id="firstNameInput" binding="{/data/firstName}" tooltip="FirstName" />
+          </Field>
+        </FormElement>
+        <FormElement>
+          <Label text="LastName" />
+          <Field>
+            <InputField id="lastNameInput" binding="{/data/lastName}" tooltip="LastName" />
+          </Field>
+        </FormElement>
+        <FormElement>
+          <Label text="Department" />
+          <Field>
+            <InputField id="departmentInput" binding="{/data/department}" tooltip="Department" />
+          </Field>
+        </FormElement>
+        <FormElement>
+          <Label text="Position" />
+          <Field>
+            <InputField id="positionInput" binding="{/data/position}" tooltip="Position" />
+          </Field>
+        </FormElement>
+      <FormElement>
+        <Field>
+          <Button id="submitButton" text="Submit" action="onSubmit" />
+          <Button id="cancelButton" text="Cancel" action="onCancel" />
+        </Field>
+      </FormElement>
+    </FormContainer>
+  </View>
+  <Controller name="MainViewController">
+    <Method name="onSubmit" />
+    <Method name="onCancel" />
+  </Controller>
+</WebDynpro>
